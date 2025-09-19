@@ -1,0 +1,321 @@
+@font-face {
+    font-family: head;
+    src: url(./assets/NetflixSans-Regular.otf);
+}
+
+body {
+    background-color: black;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.main {
+    background-image: url(assets/IN-en-20250908-TRIFECTA-perspective_0647b106-80e1-4d25-9649-63099752b49a_large.jpg);
+    height: 70vh;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+    position: relative;
+}
+
+.main .box {
+    height: 70vh;
+    opacity: 0.7;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    background-color: black;
+}
+
+nav {
+    display: flex;
+    max-width: 60vw;
+    margin: auto;
+    justify-content: space-between;
+    align-items: center;
+    height: 62px;
+}
+
+nav img {
+    width: 148px;
+    position: relative;
+    z-index: 13;
+}
+
+nav button {
+    position: relative;
+    z-index: 14;
+}
+
+.hero {
+    height: calc(100% - 62px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    gap: 23px;
+    padding: 0 30px;
+}
+
+.hero> :nth-child(1) {
+    font-weight: 700;
+    font-size: 50px;
+    font-family: head;
+    text-align: center;
+}
+
+.hero> :nth-child(2) {
+    font-weight: 350;
+    font-size: 17.8px;
+    font-family: head;
+    text-align: center;
+}
+
+.hero> :nth-child(3) {
+    font-weight: 400;
+    font-size: 18px;
+    font-family: head;
+    text-align: center;
+}
+
+.saperation {
+    height: 6px;
+    background-color: rgb(57, 56, 56);
+    z-index: 20;
+    position: relative;
+}
+
+.btn {
+    color: white;
+    background-color: rgba(23, 23, 23, 0.8);
+    padding: 8.9px 30px;
+    font-size: 14px;
+    border-radius: 7px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.btn-red-sm {
+    background-color: #e50914;
+    color: white;
+    padding: 7.5px 17.2px;
+    font-size: 14px;
+    border-radius: 7px;
+    font-weight: lighter;
+
+}
+
+.btn-red {
+    background-color: #e50914;
+    color: white;
+    padding: 15.4px 32px;
+    border-radius: 6px;
+    font-weight: lighters;
+    font-size: 17px;
+}
+
+.main input {
+    padding: 15.4px 75px;
+    border-radius: 3.5px;
+    background-color: rgba(23, 23, 23, 0.8);
+    font-size: 17px;
+    font-weight: lighter;
+    border: 1px solid rgb(95, 93, 93);
+
+}
+
+.hero-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.first {
+    display: flex;
+    justify-content: center;
+    max-width: 70vw;
+    margin: auto;
+    color: white;
+    align-items: center;
+}
+
+@media screen and (max-width: 1020px) {
+    .first {
+        flex-wrap: wrap;
+    }
+}
+
+.secimg {
+    position: relative;
+}
+
+.secimg img {
+    width: 545px;
+    position: relative;
+    z-index: 10;
+}
+
+.secimg video {
+    position: absolute;
+    top: 51px;
+    right: 0px;
+
+}
+
+.first>div {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.first>div :nth-child(1) {
+    font-family: head;
+    font-size: 40.7px;
+    font-weight: 800;
+}
+
+.first>div :nth-child(2) {
+    font-family: head;
+    font-size: 14px;
+    font-weight: 320;
+}
+
+.faq h2 {
+    text-align: left;
+    font-size: 24px;
+    padding: 10px 10px 10px 77px;
+    font-family: head;
+}
+
+.faq {
+    background-color: black;
+    color: white;
+    padding: 12px;
+    font-family: head;
+}
+
+.faqbox:hover {
+    background-color: #414141;
+    color: white;
+}
+
+.faq svg {
+    filter: invert(1);
+}
+
+.faqbox {
+    transition: all 0.5s ease-out;
+    font-size: 24px;
+    justify-content: space-between;
+    display: flex;
+    cursor: pointer;
+    background-color: #2d2d2d;
+    padding: 20px;
+    max-width: 82.3vw;
+    margin: 7px auto;
+}
+
+footer {
+    color: rgba(255, 255, 255, 0.7);
+    max-width: 60vw;
+    margin: auto;
+    padding: 60px;
+}
+
+footer .questions {
+    padding: 34px 0;
+}
+
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: rgba(255, 255, 255, 0.7);
+    font-family: head;
+}
+
+@media screen and (max-width: 1020px) {
+    .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        color: rgba(255, 255, 255, 0.7);
+    }
+}
+
+.footer a {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+}
+
+.footer-item {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+
+.foot-red {
+    background-color: #e50914;
+    color: white;
+    padding: 15.4px 32px;
+    border-radius: 6px;
+    font-weight: lighters;
+    font-size: 17px;
+}
+
+.foot {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.foot input {
+    padding: 15.4px 104px;
+    border-radius: 3.5px;
+    background-color: rgba(23, 23, 23, 0.8);
+    font-size: 17px;
+    font-weight: lighter;
+    border: 1px solid rgb(95, 93, 93);
+}
+
+.state {
+    justify-content: center;
+    color: white;
+    text-align: center;
+    font-size: 16.2px;
+    padding: 14px;
+    font-family: head;
+    font-weight: 289;
+
+}
+.engg{
+     color: white;
+    background-color: rgba(23, 23, 23, 0.8);
+    padding: 9.9px 40px;
+    font-size: 14px;
+    border-radius: 5px;
+    font-weight: 400;
+    cursor: pointer;
+
+}
+footer .fuck{
+    padding: 35px 0px;
+}
+footer .now{
+    padding: 4px;
+    font-family: head;
+}
+footer .net{
+    padding: 30px 0px;
+    font-family: head;
+}
+.net a{
+    font-size: 13px;
+}
+
